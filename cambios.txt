@@ -1,0 +1,13 @@
+puntos a agregar
+
+- menú en la página
+- convenios e información
+- fotos actualizadas (finales de esta semana)
+- sección de noticias (importante la información para ir nutriendo el sistema)
+- información resumida de cada curso (y también que redirija a los whatsapp de los
+  encargados).
+- permisos por escuela
+- en el registro, que de la opción de ingresar una beca
+- el grupo se va a llenar solo dependiendo de la inscripción
+- el grupo se va a crear por periodo
+- generar un recibo (carátula de inscripción) para enviarlo cuando el alumno se inscriba
